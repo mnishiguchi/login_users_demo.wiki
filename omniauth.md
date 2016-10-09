@@ -1,0 +1,1 @@
+- [Rails Authentication with OAuth 2.0 and OmniAuth](https://www.sitepoint.com/rails-authentication-oauth-2-0-omniauth/) by Ilya Bodrov-Krukowski
